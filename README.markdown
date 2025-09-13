@@ -1,0 +1,1 @@
+# datatbase.nvim
